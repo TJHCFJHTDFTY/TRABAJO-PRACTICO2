@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n="site.title">Teoría Musical</title>
+    <link rel="stylesheet" href="estilos.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <div>
+          <h1 data-i18n="site.title">Teoría Musical</h1>
+          <nav aria-label="Principal">
+            <ul>
+              <li>
+                <a href="#introduccion" data-i18n="nav.intro">Introducción</a>
+              </li>
+              <li>
+                <a href="#notas" data-i18n="nav.notes">Notas Musicales</a>
+              </li>
+              <li><a href="#escalas" data-i18n="nav.scales">Escalas</a></li>
+              <li><a href="#acordes" data-i18n="nav.chords">Acordes</a></li>
+              <li>
+                <a href="#actividad" data-i18n="nav.activity">Actividad</a>
+              </li>
+              <li><a href="#contacto" data-i18n="nav.contact">Contacto</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="controls">
+          <button
+            id="theme-toggle"
+            class="btn secondary"
+            type="button"
+            aria-pressed="false"
+            data-i18n="btn.theme"
+          >
+            Modo Oscuro
+          </button>
+          <label for="lang" class="sr-only">Idioma</label>
+          <select id="lang" aria-label="Idioma">
+            <option value="es">Español</option>
+            <option value="en">English</option>
+          </select>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="introduccion">
+        <h2 data-i18n="intro.h2">¿Qué es la teoría musical?</h2>
+        <p data-i18n="intro.p">
+          La teoría musical es el estudio de los elementos fundamentales de la
+          música, como el ritmo, la melodía, la armonía y la notación musical.
+          Nos permite entender cómo se construye la música y cómo interpretarla
+          correctamente.
+        </p>
+      </section>
+
+      <section id="notas">
+        <h2 data-i18n="notes.h2">Notas Musicales</h2>
+        <p data-i18n="notes.p">
+          Las notas musicales son los sonidos básicos en la música occidental.
+          Son: Do, Re, Mi, Fa, Sol, La, Si.
+        </p>
+      </section>
+
+      <section id="escalas">
+        <h2 data-i18n="scales.h2">Escalas Musicales</h2>
+        <p data-i18n="scales.p">
+          Una escala musical es una sucesión ordenada de notas. La escala mayor
+          es una de las más utilizadas.
+        </p>
+      </section>
+
+      <section id="acordes">
+        <h2 data-i18n="chords.h2">Acordes</h2>
+        <p data-i18n="chords.p">
+          Los acordes están formados por varias notas que suenan al mismo
+          tiempo. Un acorde mayor básico se forma con la tónica, la tercera
+          mayor y la quinta justa.
+        </p>
+      </section>
+
+      <section id="actividad">
+        <h2 data-i18n="activity.h2">Actividad: Ordena las notas musicales</h2>
+        <p data-i18n="activity.p">
+          Arrastra y suelta las notas para ordenarlas de forma ascendente:
+        </p>
+        <ul id="nota-lista" class="draggable-list"></ul>
+        <button id="verificar-btn" type="button" data-i18n="activity.verify">
+          Verificar orden
+        </button>
+        <button id="reiniciar-btn" type="button" data-i18n="activity.reset">
+          🔄 Reiniciar
+        </button>
+        <p id="resultado"></p>
+      </section>
+
+      <section id="contacto">
+        <h2 data-i18n="contact.h2">Contacto</h2>
+        <p data-i18n="contact.p">
+          ¿Tienes dudas o sugerencias? Envíanos un mensaje:
+        </p>
+        <form id="contact-form">
+          <div>
+            <label for="name" data-i18n="contact.nameLabel">Nombre</label>
+            <input id="name" name="name" type="text" required />
+          </div>
+          <div>
+            <label for="email" data-i18n="contact.emailLabel"
+              >Correo electrónico</label
+            >
+            <input id="email" name="email" type="email" required />
+          </div>
+          <div>
+            <label for="message" data-i18n="contact.messageLabel"
+              >Mensaje</label
+            >
+            <textarea id="message" name="message" required></textarea>
+          </div>
+          <button class="btn" type="submit" data-i18n="contact.send">
+            Enviar
+          </button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        &copy; <span id="year"></span>
+        <span data-i18n="site.title">Teoría Musical</span>.
+        <span data-i18n="site.rights">Todos los derechos reservados.</span>
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
